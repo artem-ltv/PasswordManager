@@ -3,11 +3,15 @@
   "WorkspaceRootPath": "D:\\GitHub\\PasswordManager\\PasswordManager\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{715E49CB-0577-4541-96B6-E1BEDA202730}|PasswordManager\\PasswordManager.csproj|d:\\github\\passwordmanager\\passwordmanager\\passwordmanager\\models\\passwordentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{715E49CB-0577-4541-96B6-E1BEDA202730}|PasswordManager\\PasswordManager.csproj|solutionrelative:passwordmanager\\models\\passwordentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{715E49CB-0577-4541-96B6-E1BEDA202730}|PasswordManager\\PasswordManager.csproj|d:\\github\\passwordmanager\\passwordmanager\\passwordmanager\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{715E49CB-0577-4541-96B6-E1BEDA202730}|PasswordManager\\PasswordManager.csproj|solutionrelative:passwordmanager\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{715E49CB-0577-4541-96B6-E1BEDA202730}|PasswordManager\\PasswordManager.csproj|d:\\github\\passwordmanager\\passwordmanager\\passwordmanager\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{715E49CB-0577-4541-96B6-E1BEDA202730}|PasswordManager\\PasswordManager.csproj|D:\\GitHub\\PasswordManager\\PasswordManager\\passwordmanager\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{715E49CB-0577-4541-96B6-E1BEDA202730}|PasswordManager\\PasswordManager.csproj|solutionrelative:passwordmanager\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -23,6 +27,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "PasswordEntry.cs",
+              "DocumentMoniker": "D:\\GitHub\\PasswordManager\\PasswordManager\\PasswordManager\\Models\\PasswordEntry.cs",
+              "RelativeDocumentMoniker": "PasswordManager\\Models\\PasswordEntry.cs",
+              "ToolTip": "D:\\GitHub\\PasswordManager\\PasswordManager\\PasswordManager\\Models\\PasswordEntry.cs",
+              "RelativeToolTip": "PasswordManager\\Models\\PasswordEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T21:26:14.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "D:\\GitHub\\PasswordManager\\PasswordManager\\PasswordManager\\MainWindow.xaml",
               "RelativeDocumentMoniker": "PasswordManager\\MainWindow.xaml",
@@ -34,7 +51,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "D:\\GitHub\\PasswordManager\\PasswordManager\\PasswordManager\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "PasswordManager\\MainWindow.xaml.cs",
@@ -42,8 +59,7 @@
               "RelativeToolTip": "PasswordManager\\MainWindow.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-15T21:10:46.113Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-15T21:10:46.113Z"
             }
           ]
         }
